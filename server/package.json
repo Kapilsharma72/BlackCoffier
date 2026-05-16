@@ -1,0 +1,30 @@
+{
+  "name": "blackcoffer-dashboard-server",
+  "version": "1.0.0",
+  "description": "Blackcoffer Insights Dashboard - Express API server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node seed.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.1"
+  },
+  "devDependencies": {
+    "fast-check": "^3.19.0",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/__tests__/**/*.js",
+      "**/*.test.js"
+    ]
+  }
+}

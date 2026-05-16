@@ -1,0 +1,5 @@
+{
+  "watch": ["*.js", "controllers", "models", "routes"],
+  "ext": "js",
+  "ignore": ["__tests__", "*.test.js", "../jsondata.json", "jsondata.json"]
+}
