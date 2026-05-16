@@ -157,6 +157,34 @@ Runs both the server suite (Jest + property-based tests with fast-check) and the
 
 ---
 
+## Screenshots
+
+### Dashboard overview — stat cards and core metrics
+![Stat cards and KPI overview](Screenshots/Screenshot%202026-05-16%20164153.png)
+
+### Intensity, likelihood & relevance by sector
+![Core metrics grouped bar chart](Screenshots/Screenshot%202026-05-16%20164207.png)
+
+### Strategy & classification — PESTLE and SWOT
+![PESTLE donut and SWOT donut charts](Screenshots/Screenshot%202026-05-16%20164220.png)
+
+### Impact distribution and top news sources
+![Impact distribution and top sources bar charts](Screenshots/Screenshot%202026-05-16%20164227.png)
+
+### Time & topics — year timeline and likelihood radar
+![Year trend line chart and likelihood radar](Screenshots/Screenshot%202026-05-16%20164236.png)
+
+### Topic landscape — D3 force bubble chart
+![Topic frequency bubble chart](Screenshots/Screenshot%202026-05-16%20164244.png)
+
+### Geography — interactive world intensity map
+![World choropleth map with intensity gradient](Screenshots/Screenshot%202026-05-16%20164257.png)
+
+### Relationships — scatter plot and sample records
+![Likelihood vs relevance scatter plot and data table](Screenshots/Screenshot%202026-05-16%20164306.png)
+
+---
+
 ## Visualizations covered
 
 | Required dimension | Where it appears |
